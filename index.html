@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunalu Bulathsinhala | Filmmaker and Designer</title>
+<meta name="description" content="Arunalu Bulathsinhala, graphic designer and content creator in Sri Lanka, founder of Ageena Studios.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Oswald:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#">Arunalu</a>
+  <div><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></div>
+</nav>
+<header>
+  <div>
+    <p>I'm Arunalu Bulathsinhala</p>
+    <h1>Filmmaker.<br>Designer.</h1>
+    <p>Graphic designer and content creator, founder of Ageena Studios. I tell stories that move people.</p>
+    <a class="btn" href="#work">See my work</a>
+    <a class="btn" id="reel" target="_blank" rel="noopener" hidden>Play reel</a>
+  </div>
+</header>
+<main>
+<section id="work">
+  <h2>Visual stories.<br>Made to feel.</h2>
+  <div class="two">
+    <a class="card wide" href="category.html?type=reels"><div><h3>Reels</h3><small>View projects</small></div></a>
+    <a class="card wide" href="category.html?type=design"><div><h3>Graphic design</h3><small>View projects</small></div></a>
+  </div>
+</section>
+<section id="about">
+  <h2>A storyteller based in Sri Lanka</h2>
+  <p style="max-width:36em">I blend emotion, visuals and design to tell stories that stay with you. Through Ageena Studios, I create graphics and social media content.</p>
+</section>
+<section id="services">
+  <h2>What I do</h2>
+  <div class="services">
+    <div><h3>Filmmaking</h3><p>Short films and video content.</p></div>
+    <div><h3>Graphic design</h3><p>Posters, logos, banners and brand identity.</p></div>
+    <div><h3>Social media content</h3><p>Posts and videos made for your page.</p></div>
+  </div>
+</section>
+<section id="contact">
+  <h2>Let's create something together</h2>
+  <a class="btn" id="wa" target="_blank" rel="noopener">Message me on WhatsApp</a>
+  <a class="btn" id="mail">Send an email</a>
+</section>
+</main>
+<footer>© 2026 Arunalu Bulathsinhala · Ageena Studios</footer>
+<script src="data.js"></script>
+<script>
+document.getElementById("wa").href = "https://wa.me/" + WHATSAPP;
+document.getElementById("mail").href = "mailto:" + EMAIL;
+if (REEL) { const r = document.getElementById("reel"); r.href = REEL; r.hidden = false; }
+</script>
+</body>
+</html>

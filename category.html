@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arunalu Bulathsinhala</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Oswald:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div class="top"><a class="logo" href="index.html">Arunalu</a><a class="btn" id="back">Back</a></div>
+<main class="page"><h2 id="title"></h2><p id="desc"></p><div id="list"></div></main>
+<script src="data.js"></script>
+<script>
+const q = new URLSearchParams(location.search);
+const $ = id => document.getElementById(id);
+const type = q.get("type") === "reels" ? "reels" : "design";
+$("back").href = "index.html#work";
+$("title").textContent = type === "reels" ? "Reels" : "Graphic design";
+$("list").className = "grid";
+$("list").innerHTML = PROJECTS[type].map(p => `<a class="card" href="project.html?type=${type}&id=${p.id}">
+  ${p.cover ? `<img src="${p.cover}" alt="">` : ""}<div><h3>${p.name}</h3><small>${p.label}</small></div></a>`).join("");
+</script></body></html>
